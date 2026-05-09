@@ -1,0 +1,3 @@
+Foi desenvolvido um ambiente de Big Data utilizando Docker Compose para simular um cluster Hadoop. O ambiente foi composto pelos serviços NameNode e DataNode para armazenamento distribuído no HDFS, ResourceManager e NodeManager para gerenciamento de recursos via YARN, além de um container Jupyter PySpark Notebook para desenvolvimento e processamento distribuído utilizando Apache Spark.
+
+O dataset escolhido para o projeto foi o Avazu CTR Prediction, disponível no Kaggle. Os arquivos train.gz, test.gz e sampleSubmission.gz foram armazenados no HDFS no diretório /datasets/avazu, permitindo processamento distribuído de grandes volumes de dados.

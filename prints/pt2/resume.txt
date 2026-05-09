@@ -1,0 +1,1 @@
+O dataset Avazu CTR possui mais de 40 milhões de registros, caracterizando um cenário real de Big Data. Durante a análise exploratória foi identificado forte desbalanceamento entre as classes, onde a quantidade de registros sem clique é significativamente maior que a quantidade de registros com clique.
